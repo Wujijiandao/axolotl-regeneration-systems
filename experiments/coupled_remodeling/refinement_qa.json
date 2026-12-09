@@ -1,0 +1,40 @@
+{
+  "refinement_conditions": 8,
+  "regressions": [
+    {
+      "kind": "scar",
+      "dt": 0.2,
+      "supply": 0.25,
+      "checkpoints": 877,
+      "max_difference": 0.0
+    },
+    {
+      "kind": "scar",
+      "dt": 0.2,
+      "supply": 1.0,
+      "checkpoints": 877,
+      "max_difference": 0.0
+    },
+    {
+      "kind": "memory",
+      "dt": 0.2,
+      "supply": 0.25,
+      "checkpoints": 877,
+      "max_difference": 0.0
+    },
+    {
+      "kind": "memory",
+      "dt": 0.2,
+      "supply": 1.0,
+      "checkpoints": 877,
+      "max_difference": 0.0
+    }
+  ],
+  "frozen_members": 1322,
+  "frozen_changed": [],
+  "transport_error": 1.4802973661668753e-16,
+  "mass_error": 1.3145040611561853e-13,
+  "spatial_error": 2.220446049250313e-15,
+  "resource_error": 2.133404564119701e-12,
+  "field_error": 5.329070518200751e-15
+}

@@ -1,0 +1,9 @@
+{
+  "conditions": 240,
+  "solves": 480,
+  "max_mass_error": 8.881784197001252e-16,
+  "max_signal_balance": 8.526512829121202e-14,
+  "max_effector_balance": 6.394884621840902e-14,
+  "max_tolerance_difference": 3.884805941378744e-07,
+  "scope": "Independent normalized reduced model; not joint engine, no fitted biological parameters or gene expression predictions. DOI 10.1038/s41467-026-78607-5."
+}

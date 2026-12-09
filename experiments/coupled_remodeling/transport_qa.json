@@ -1,0 +1,11 @@
+{
+  "conditions": 20,
+  "transport_conditions": 12,
+  "transport_steps": 4872,
+  "transport_error": 1.4802973661668753e-16,
+  "mass_error": 9.592326932761353e-14,
+  "spatial_error": 2.609024107869118e-15,
+  "resource_error": 6.501466032204917e-13,
+  "field_error": 4.440892098500626e-15,
+  "scope": "Exploratory v4.2.11-type conservative precursor transport on transverse strips, first cycle only; second cycle same dynamics. No anatomical validation or full spatial physiology."
+}

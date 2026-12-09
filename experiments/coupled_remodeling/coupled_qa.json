@@ -1,0 +1,10 @@
+{
+  "conditions": 50,
+  "baseline_checks": 4,
+  "baseline_max_endpoint_difference": 0.0,
+  "mass_error": 7.460698725481052e-14,
+  "spatial_error": 2.581268532253489e-15,
+  "resource_error": 6.501466032204917e-13,
+  "field_error": 5.329070518200751e-15,
+  "scope": "Reduced transverse spatial proxy with inherited engine; no full PDE or biological calibration. Conditional geometry; no recycling. Comparison of selected baseline endpoints, not full regression."
+}

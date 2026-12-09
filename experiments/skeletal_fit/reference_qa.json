@@ -1,0 +1,10 @@
+{
+  "records": 240,
+  "means": 24,
+  "fit_conditions": 36,
+  "optimizations": 432,
+  "all_best_success": true,
+  "max_dimensionless_shape_tolerance_diff": 8.280133363680608e-09,
+  "source_sha256": "1177b9b6c689a544960f7ab9561d4981572e56ee306c8f8b2135341c1d8f25ab",
+  "scope": "Historical condition means; two readouts and two bones are not independent cohorts. Equal-complexity reduced models; no molecular fit, no biological identification. Four free parameters each, same bounds; delay may hit bounds."
+}

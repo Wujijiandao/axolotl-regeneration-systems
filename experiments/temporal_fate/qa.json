@@ -1,0 +1,9 @@
+{
+  "conditions": 36,
+  "baseline_cases": 12,
+  "max_mass_ledger": 1.4654943925052066e-14,
+  "max_resource_error": 8.846257060213247e-13,
+  "max_baseline_dynamic_qs_error": 1.2434497875801753e-14,
+  "max_pulse_dynamic_qs_difference": 0.4272194314582074,
+  "scope": "Time-dependent quasi-steady engine and delayed-fate diagnostic on same gross CT input; diagnostic does not feed back. Model units, no animal validation."
+}

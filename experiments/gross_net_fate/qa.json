@@ -1,0 +1,11 @@
+{
+  "candidate_conditions": 24,
+  "rate_only_comparators": 16,
+  "original_trajectory_checks": 8,
+  "disabled_sentinels": 2,
+  "max_reference_difference": 0.0,
+  "max_resource_error": 4.742872761198669e-13,
+  "max_fate_error": 3.9968028886505635e-14,
+  "max_step_mass_error": 1.0658141036401503e-14,
+  "scope": "Quasi-steady fate-yield feedback only; no spatial or biological validation."
+}
