@@ -1,0 +1,33 @@
+{
+  "manuscript": "R0.22",
+  "scientific_calculations": "through v4.3.7",
+  "scope": "Selected compact-package tests; no new empirical fitting or full historical rerun",
+  "public_smoke_coupled_selected_endpoint_max_abs_difference": 1.3877787807814457e-17,
+  "public_common_engine_smoke_conditions": 24,
+  "status": "passed",
+  "historical_v432_and_original_v433_sources": "not recovered; v4.3.3-R is independent reconstruction",
+  "layout_release": "4.3.8-r1",
+  "layout_scope": "Directory, imports, runner entry points and documentation only; no scientific model changes or new fitting.",
+  "layout_tests": {
+    "common_physiology": {
+      "conditions": 24,
+      "max_endpoint_difference": 0
+    },
+    "temporal_fate": {
+      "conditions": 36,
+      "max_numeric_endpoint_difference": 0
+    },
+    "spatial_growth": {
+      "conditions": 30,
+      "max_numeric_endpoint_difference": 0
+    },
+    "coupled_remodeling_smoke": {
+      "conditions": 1,
+      "selected_endpoint_max_difference": 1.3877787807814457e-17
+    },
+    "remodeling_figure": "generated successfully"
+  },
+  "reference_assets_byte_identical": 61,
+  "external_data_fitting_rerun": false,
+  "full_historical_regression_rerun": false
+}

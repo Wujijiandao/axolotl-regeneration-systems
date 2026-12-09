@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript and software release."
+title: "A mechanistic systems model of axolotl limb regeneration"
+authors:
+  - family-names: Zhang
+    given-names: Yuzhan
+    orcid: "https://orcid.org/0009-0000-3121-7972"
+version: "4.3.8-r1"
