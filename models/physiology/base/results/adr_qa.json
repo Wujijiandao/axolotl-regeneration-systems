@@ -1,0 +1,28 @@
+{
+  "selected": [
+    {
+      "mode": "dual_mtor",
+      "local_alpha": true,
+      "passes": 13,
+      "total": 13,
+      "added_states": 0,
+      "injury_induced": true,
+      "agonist_alone_insufficient": true,
+      "source_innervation": true,
+      "receiver_innervation": true,
+      "source_den_no_agonist_rescue": true,
+      "receiver_den_no_agonist_rescue": true,
+      "sympathetic_dependence": true,
+      "alpha2a_dependence": true,
+      "remote_mtor_dependence": true,
+      "beta_not_required_remote": true,
+      "agonist_with_injury": true,
+      "local_beta_translation": true,
+      "local_alpha_translation": true
+    }
+  ],
+  "new_passes": 13,
+  "half_step_same_boolean": true,
+  "max_ledger_residual": 5.861977570020827e-13,
+  "max_priming_step_difference": 0.0010962689006482895
+}

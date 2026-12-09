@@ -1,0 +1,120 @@
+[
+  {
+    "dt": 0.2,
+    "kind": "memory",
+    "passed": 48,
+    "total": 48,
+    "failed": [],
+    "extra": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "closure": 6.199485369506874e-13
+  },
+  {
+    "dt": 0.2,
+    "kind": "scar",
+    "passed": 44,
+    "total": 48,
+    "failed": [
+      "early_immune_closure_no_blastema",
+      "immune_recovery_no_auto_restart",
+      "denervation",
+      "NRG_block"
+    ],
+    "extra": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "closure": 6.092903959142859e-13
+  },
+  {
+    "dt": 0.2,
+    "kind": "neutral",
+    "passed": 43,
+    "total": 48,
+    "failed": [
+      "late_immune_completion",
+      "pituitary_impairment",
+      "partial_hormone_rescue",
+      "PRLR_pattern_proxy",
+      "progression_impaired"
+    ],
+    "extra": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "closure": 6.004086117172847e-13
+  },
+  {
+    "dt": 0.1,
+    "kind": "memory",
+    "passed": 48,
+    "total": 48,
+    "failed": [],
+    "extra": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "closure": 6.465938895416912e-13
+  },
+  {
+    "dt": 0.1,
+    "kind": "scar",
+    "passed": 44,
+    "total": 48,
+    "failed": [
+      "early_immune_closure_no_blastema",
+      "immune_recovery_no_auto_restart",
+      "denervation",
+      "NRG_block"
+    ],
+    "extra": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "closure": 1.1333156635373598e-12
+  },
+  {
+    "dt": 0.1,
+    "kind": "neutral",
+    "passed": 43,
+    "total": 48,
+    "failed": [
+      "late_immune_completion",
+      "pituitary_impairment",
+      "partial_hormone_rescue",
+      "PRLR_pattern_proxy",
+      "progression_impaired"
+    ],
+    "extra": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "closure": 6.554756737386924e-13
+  }
+]

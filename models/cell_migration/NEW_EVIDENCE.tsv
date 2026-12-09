@@ -1,0 +1,5 @@
+candidate_id	source	url	constraint	status
+E35	Currie et al. 2016 Dev Cell	https://doi.org/10.1016/j.devcel.2016.10.013	PDGFR inhibition during digit regeneration impairs fibroblast migration and blastema formation despite wound healing; early and late migration differ in tissue contribution	qualitative joint candidate; no official L-grade promotion
+E36	Kragl et al. 2009 Nature	https://doi.org/10.1038/nature08152	lineage restriction; dermis contributes to connective tissues, not muscle; positional identity is cell-type specific	registered candidate; not implemented
+E37	Gerber et al. 2018 Science	https://pubmed.ncbi.nlm.nih.gov/30262634/	connective tissue state convergence with lineage tracing; GSE106269	registered candidate; no new data processed
+E38	Leigh et al. 2018 Nat Commun	https://pubmed.ncbi.nlm.nih.gov/30514844/	blastema cell diversity and inferred differentiation trajectories	registered candidate; not implemented

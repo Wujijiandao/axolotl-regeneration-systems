@@ -1,0 +1,16 @@
+{
+  "calibration_q": 0.33454940805722516,
+  "calibration_k": {
+    "1": 0.02306507091967916,
+    "2": 0.06795408391009873
+  },
+  "calibration_peaks": {
+    "1": 1.9749274768866254,
+    "2": 1.9749277617037293
+  },
+  "sequence_count": 108,
+  "sensitivity_count": 16,
+  "rescue_count": 12,
+  "max_balance": 3.319122754419368e-12,
+  "rescue_timing_count": 28
+}

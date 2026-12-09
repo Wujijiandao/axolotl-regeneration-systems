@@ -1,0 +1,7 @@
+ID	Source	URL	Biological constraint	Implementation status
+E35	Currie et al. 2016	https://doi.org/10.1016/j.devcel.2016.10.013	PDGFR-dependent migration, wound closure can persist during inhibited blastema formation in digits	previous candidate; retained
+E36	Kragl et al. 2009	https://doi.org/10.1038/nature08152	restricted tissue origins, positional identity differs by cell type	four-origin allocation hypothesis; no grade promotion
+E37	Gerber et al. 2018	https://pubmed.ncbi.nlm.nih.gov/30262634/	CT state convergence and later differentiation	CT precursor abstraction; GSE106269 not analyzed
+E38	Leigh et al. 2018	https://doi.org/10.1038/s41467-018-07604-0	blastema heterogeneity and inferred differentiation paths	biological context; no quantitative trajectory model
+E39	Sandoval-Guzman et al. 2014	https://pubmed.ncbi.nlm.nih.gov/24268695/	axolotl myogenic satellite cell contribution	myogenic source restriction; candidate registration
+E34	Hu et al. 2026	https://doi.org/10.1002/advs.202524339	CT regulatory function	old ablate_ct behavior retained; production-only perturbations distinct

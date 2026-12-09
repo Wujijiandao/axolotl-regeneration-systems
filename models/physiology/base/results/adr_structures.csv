@@ -1,0 +1,11 @@
+mode,local_alpha,passes,total,added_states,injury_induced,agonist_alone_insufficient,source_innervation,receiver_innervation,source_den_no_agonist_rescue,receiver_den_no_agonist_rescue,sympathetic_dependence,alpha2a_dependence,remote_mtor_dependence,beta_not_required_remote,agonist_with_injury,local_beta_translation,local_alpha_translation
+legacy,False,6,13,0,True,True,False,False,False,False,False,True,False,True,True,True,False
+legacy,True,7,13,0,True,True,False,False,False,False,False,True,False,True,True,True,True
+source,False,9,13,0,True,True,True,False,True,False,True,True,False,True,True,True,False
+source,True,10,13,0,True,True,True,False,True,False,True,True,False,True,True,True,True
+receiver,False,8,13,0,True,True,False,True,False,True,False,True,False,True,True,True,False
+receiver,True,9,13,0,True,True,False,True,False,True,False,True,False,True,True,True,True
+dual,False,11,13,0,True,True,True,True,True,True,True,True,False,True,True,True,False
+dual,True,12,13,0,True,True,True,True,True,True,True,True,False,True,True,True,True
+dual_mtor,False,12,13,0,True,True,True,True,True,True,True,True,True,True,True,True,False
+dual_mtor,True,13,13,0,True,True,True,True,True,True,True,True,True,True,True,True,True
